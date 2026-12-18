@@ -1,0 +1,16 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      menores:
+        update-types: [minor, patch]
+    ignore:
+      - dependency-name: "expo*"
+      - dependency-name: "react*"
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
